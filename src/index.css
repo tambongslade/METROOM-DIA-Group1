@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: #000;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+/* React Calendar overrides for dark theme */
+.react-calendar {
+  background: transparent !important;
+  border: none !important;
+  font-family: 'Inter', sans-serif !important;
+  width: 100% !important;
+  color: #fff !important;
+}
+
+.react-calendar__navigation button {
+  color: #fff !important;
+  font-size: 1rem !important;
+  min-width: 44px !important;
+}
+
+.react-calendar__navigation button:hover,
+.react-calendar__navigation button:focus {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+}
+
+.react-calendar__month-view__weekdays {
+  color: #9ca3af !important;
+  font-size: 0.75rem !important;
+  text-transform: uppercase !important;
+}
+
+.react-calendar__month-view__weekdays abbr {
+  text-decoration: none !important;
+}
+
+.react-calendar__tile {
+  color: #fff !important;
+  padding: 10px !important;
+  border-radius: 8px !important;
+  font-size: 0.875rem !important;
+}
+
+.react-calendar__tile:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.react-calendar__tile--now {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.react-calendar__tile--active {
+  background: rgba(255, 255, 255, 0.25) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+.react-calendar__tile:disabled {
+  color: #4b5563 !important;
+  background: transparent !important;
+  cursor: not-allowed !important;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth {
+  color: #4b5563 !important;
+}
